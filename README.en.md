@@ -34,12 +34,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/dtdias/decompiler-progress"><img src="./assets/decompiler-progress-cover.svg" alt="Progress R-Code Inspector banner with an R-code inspection panel" width="100%" /></a>
+      <h3><a href="https://github.com/dtdias/decompiler-progress">Progress R-Code Inspector</a></h3>
+      <p>Progress/OpenEdge R-code inspector: opens the <code>.r</code>, emits CP850 documentary source and rebuilds behaviour-validated functions, never executing the binary.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>OpenEdge</code></p>
+      <a href="https://github.com/dtdias/decompiler-progress">View repository</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover.svg" alt="Status Board dashboard for weekly reports and delivery tracking" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/status-board">Status Board</a></h3>
       <p>Turns weekly operational work into clear, editable, versioned PPTX reports.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
       <a href="https://statusboard.trajano.dev.br/login">Open project</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="BidInAction illustration of a gemstone and auction gavel" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/BidInAction">BidInAction</a></h3>
@@ -47,8 +56,6 @@
       <p><code>Python</code> <code>PySide6</code> <code>Requests</code></p>
       <a href="https://github.com/dtdias/BidInAction">View repository</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dtdias/neural-meter"><img src="./assets/neural-meter-cover.svg" alt="NeuralMeter HUD tracking AI usage limits" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/neural-meter">NeuralMeter</a></h3>
@@ -56,6 +63,8 @@
       <p><code>Python</code> <code>PySide6</code> <code>SQLite</code> <code>Manifest V3</code></p>
       <a href="https://github.com/dtdias/neural-meter">View repository</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dtdias/mercadovoz-pwa"><img src="./assets/mercadovoz-cover.svg" alt="MercadoVoz shopping cart controlled by voice" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/mercadovoz-pwa">MercadoVoz PWA</a></h3>
@@ -63,6 +72,7 @@
       <p><code>PWA</code> <code>React</code> <code>TypeScript</code></p>
       <a href="https://lista.trajano.dev.br">Open project</a>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
