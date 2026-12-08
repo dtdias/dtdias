@@ -50,7 +50,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="BidInAction illustration of a gemstone and auction gavel" width="100%" /></a>
+      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="BidInAction panel with filters and jewelry lots from Caixa auctions" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/BidInAction">BidInAction</a></h3>
       <p>Desktop tool for filtering jewelry auctions from the Caixa auction portal.</p>
       <p><code>Python</code> <code>PySide6</code> <code>Requests</code></p>

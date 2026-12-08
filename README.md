@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Daniel Trajano Dias - Full Stack Developer" width="100%" />
+  <img src="./assets/profile-banner-pt.svg" alt="Daniel Trajano Dias - Full Stack Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -34,14 +34,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/decompiler-progress"><img src="./assets/decompiler-progress-cover.svg" alt="Banner do Progress R-Code Inspector com painel de inspeção de R-code" width="100%" /></a>
+      <a href="https://github.com/dtdias/decompiler-progress"><img src="./assets/decompiler-progress-cover-pt.svg" alt="Banner do Progress R-Code Inspector com painel de inspeção de R-code" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/decompiler-progress">Progress R-Code Inspector</a></h3>
       <p>Inspetor de R-code Progress/OpenEdge: abre o <code>.r</code>, gera fonte documental em CP850 e reconstrói funções validadas por comportamento, sem nunca executar o binário.</p>
       <p><code>Python</code> <code>PySide6</code> <code>OpenEdge</code></p>
       <a href="https://github.com/dtdias/decompiler-progress">Ver repositório</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover.svg" alt="Dashboard do Status Board para relatórios e acompanhamento semanal" width="100%" /></a>
+      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover-pt.svg" alt="Dashboard do Status Board para relatórios e acompanhamento semanal" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/status-board">Status Board</a></h3>
       <p>Transforma o trabalho operacional semanal em relatórios PPTX claros, editáveis e versionados.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
@@ -50,14 +50,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="Ilustração de joia e martelo de leilão do BidInAction" width="100%" /></a>
+      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover-pt.svg" alt="Painel do BidInAction com filtros e lotes de joias de leilões da Caixa" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/BidInAction">BidInAction</a></h3>
       <p>Ferramenta desktop para filtrar leilões de joias no portal de leilões da Caixa.</p>
       <p><code>Python</code> <code>PySide6</code> <code>Requests</code></p>
       <a href="https://github.com/dtdias/BidInAction">Ver repositório</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/neural-meter"><img src="./assets/neural-meter-cover.svg" alt="HUD do NeuralMeter monitorando cotas de uso de IA" width="100%" /></a>
+      <a href="https://github.com/dtdias/neural-meter"><img src="./assets/neural-meter-cover-pt.svg" alt="HUD do NeuralMeter monitorando cotas de uso de IA" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/neural-meter">NeuralMeter</a></h3>
       <p>Monitor local das cotas de 5 horas e semanais do Claude e do ChatGPT, sem registrar o texto dos prompts.</p>
       <p><code>Python</code> <code>PySide6</code> <code>SQLite</code> <code>Manifest V3</code></p>
@@ -66,7 +66,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/mercadovoz-pwa"><img src="./assets/mercadovoz-cover.svg" alt="Carrinho de compras com comando de voz do MercadoVoz" width="100%" /></a>
+      <a href="https://github.com/dtdias/mercadovoz-pwa"><img src="./assets/mercadovoz-cover-pt.svg" alt="Carrinho de compras com comando de voz do MercadoVoz" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/mercadovoz-pwa">MercadoVoz PWA</a></h3>
       <p>Aplicação PWA para lista de compras e mercado por voz.</p>
       <p><code>PWA</code> <code>React</code> <code>TypeScript</code></p>
