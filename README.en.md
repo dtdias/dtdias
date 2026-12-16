@@ -72,7 +72,13 @@
       <p><code>PWA</code> <code>React</code> <code>TypeScript</code></p>
       <a href="https://lista.trajano.dev.br">Open project</a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dtdias/pratichat"><img src="./assets/pratichat-cover.svg" alt="PratiChat support inbox with WhatsApp tickets and conversations" width="100%" /></a>
+      <h3><a href="https://github.com/dtdias/pratichat">PratiChat</a></h3>
+      <p>Team support hub for WhatsApp operations: tickets, queues, campaigns and automations in real time.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code></p>
+      <a href="https://github.com/dtdias/pratichat">View repository</a>
+    </td>
   </tr>
 </table>
 
