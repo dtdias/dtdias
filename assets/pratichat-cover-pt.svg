@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <title>PratiChat — Capa do projeto em destaque</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Midnight_canvas" data-name="Midnight canvas" x="0" y="0" width="1200" height="600" fill="#0f1020"/>
+    <circle id="Violet_ambient_glow" data-name="Violet ambient glow" cx="930" cy="120" r="320" fill="#8b5cf6" opacity="0.1"/>
+    <circle id="Green_ambient_glow" data-name="Green ambient glow" cx="110" cy="540" r="230" fill="#22c55e" opacity="0.06"/>
+    <rect id="Canvas_frame" data-name="Canvas frame" x="0.5" y="0.5" width="1199" height="599" fill="none" stroke="#2a2b48" stroke-width="1"/>
+    <rect id="Accent_bar" data-name="Accent bar" x="80" y="72" width="48" height="5" rx="2.5" fill="#a78bfa"/>
+    <text transform="matrix(1 0 0 1 80 119)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="16" font-weight="bold" fill="#c4b5fd"><tspan x="0" y="0">PROJETO  /  06</tspan></text>
+    <text transform="matrix(1 0 0 1 80 218)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="52" font-weight="bold" fill="#f5f3ff"><tspan x="0" y="0">PratiChat</tspan></text>
+    <text transform="matrix(1 0 0 1 82 266)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="22" fill="#aeb0cc"><tspan x="0" y="0">Atendimento no WhatsApp,</tspan></text>
+    <text transform="matrix(1 0 0 1 82 292)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="22" fill="#aeb0cc"><tspan x="0" y="0">organizado em equipe.</tspan></text>
+    <rect id="Pill_TICKETS" data-name="Pill TICKETS" x="80" y="410" width="100" height="36" rx="18" fill="#1e1b3d" stroke="#4c3f8a" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 130 433)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#ddd6fe" text-anchor="middle"><tspan x="0" y="0">TICKETS</tspan></text>
+    <rect id="Pill_MULTIATENDENTE" data-name="Pill MULTIATENDENTE" x="191" y="410" width="167" height="36" rx="18" fill="#0f2e1f" stroke="#1f6b43" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 274.5 433)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#86efac" text-anchor="middle"><tspan x="0" y="0">MULTIATENDENTE</tspan></text>
+    <rect id="App_window" data-name="App window" x="550" y="82" width="580" height="436" rx="14" fill="#161830" stroke="#2e2f52" stroke-width="1.5"/>
+    <rect id="Header_band" data-name="Header band" x="556" y="88" width="568" height="46" rx="8" fill="#1d1f3c"/>
+    <circle id="Header_dot" data-name="Header dot" cx="576" cy="111" r="5" fill="#a78bfa"/>
+    <text transform="matrix(1 0 0 1 592 116)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#ece9ff"><tspan x="0" y="0">PRATICHAT  /  ATENDIMENTO</tspan></text>
+    <rect id="LIVE_chip" data-name="AO VIVO chip" x="1020" y="99" width="84" height="24" rx="12" fill="#0f2e1f" stroke="#22c55e" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 1062 115)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#86efac" text-anchor="middle"><tspan x="0" y="0">AO VIVO</tspan></text>
+    <line id="Column_divider" data-name="Column divider" x1="766" y1="134" x2="766" y2="466" stroke="#2a2c50" stroke-width="1"/>
+    <rect id="Selected_ticket" data-name="Selected ticket" x="562" y="148" width="198" height="72" rx="10" fill="#241f4f" stroke="#a78bfa" stroke-width="1.5"/>
+    <circle id="Avatar_1" data-name="Avatar 1" cx="584" cy="182" r="15" fill="#7c3aed"/>
+    <text transform="matrix(1 0 0 1 584 186)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">AS</tspan></text>
+    <text transform="matrix(1 0 0 1 608 176)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#f1efff"><tspan x="0" y="0">Ana Souza</tspan></text>
+    <text transform="matrix(1 0 0 1 608 194)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="12" fill="#9c9cc0"><tspan x="0" y="0">Pedido chegou?</tspan></text>
+    <rect id="Tag_1" data-name="Tag 1" x="608" y="200" width="64" height="16" rx="8" fill="#1e2f4a"/>
+    <text transform="matrix(1 0 0 1 640 212)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="10" font-weight="bold" fill="#93c5fd" text-anchor="middle"><tspan x="0" y="0">Vendas</tspan></text>
+    <circle id="Avatar_2" data-name="Avatar 2" cx="584" cy="260" r="15" fill="#0e7490"/>
+    <text transform="matrix(1 0 0 1 584 264)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">BL</tspan></text>
+    <text transform="matrix(1 0 0 1 608 254)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#f1efff"><tspan x="0" y="0">Bruno Lima</tspan></text>
+    <text transform="matrix(1 0 0 1 608 272)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="12" fill="#9c9cc0"><tspan x="0" y="0">Trocar endereço</tspan></text>
+    <rect id="Tag_2" data-name="Tag 2" x="608" y="278" width="64" height="16" rx="8" fill="#1d3a2c"/>
+    <text transform="matrix(1 0 0 1 640 290)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="10" font-weight="bold" fill="#86efac" text-anchor="middle"><tspan x="0" y="0">Suporte</tspan></text>
+    <circle id="Counter_2" data-name="Counter 2" cx="748" cy="260" r="9" fill="#22c55e"/>
+    <text transform="matrix(1 0 0 1 748 264)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#0c1a12" text-anchor="middle"><tspan x="0" y="0">3</tspan></text>
+    <circle id="Avatar_3" data-name="Avatar 3" cx="584" cy="338" r="15" fill="#475569"/>
+    <text transform="matrix(1 0 0 1 584 342)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">CM</tspan></text>
+    <text transform="matrix(1 0 0 1 608 332)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#f1efff"><tspan x="0" y="0">Carla Mendes</tspan></text>
+    <text transform="matrix(1 0 0 1 608 350)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="12" fill="#9c9cc0"><tspan x="0" y="0">Preço do plano?</tspan></text>
+    <rect id="Tag_3" data-name="Tag 3" x="608" y="356" width="64" height="16" rx="8" fill="#1e2f4a"/>
+    <text transform="matrix(1 0 0 1 640 368)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="10" font-weight="bold" fill="#93c5fd" text-anchor="middle"><tspan x="0" y="0">Vendas</tspan></text>
+    <circle id="Avatar_4" data-name="Avatar 4" cx="584" cy="416" r="15" fill="#6d28d9" fill-opacity="0.6"/>
+    <text transform="matrix(1 0 0 1 584 420)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">DR</tspan></text>
+    <text transform="matrix(1 0 0 1 608 410)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="bold" fill="#f1efff"><tspan x="0" y="0">Diego Rocha</tspan></text>
+    <text transform="matrix(1 0 0 1 608 428)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="12" fill="#9c9cc0"><tspan x="0" y="0">Valeu, obrigado!</tspan></text>
+    <rect id="Tag_4" data-name="Tag 4" x="608" y="434" width="64" height="16" rx="8" fill="#1d3a2c"/>
+    <text transform="matrix(1 0 0 1 640 446)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="10" font-weight="bold" fill="#86efac" text-anchor="middle"><tspan x="0" y="0">Suporte</tspan></text>
+    <circle id="Counter_4" data-name="Counter 4" cx="748" cy="416" r="9" fill="#22c55e"/>
+    <text transform="matrix(1 0 0 1 748 420)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="11" font-weight="bold" fill="#0c1a12" text-anchor="middle"><tspan x="0" y="0">1</tspan></text>
+    <text transform="matrix(1 0 0 1 784 176)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#f1efff"><tspan x="0" y="0">Ana Souza</tspan></text>
+    <line id="Chat_header_divider" data-name="Chat header divider" x1="784" y1="186" x2="1108" y2="186" stroke="#2a2c50" stroke-width="1"/>
+    <rect id="Bubble_client_1" data-name="Bubble client 1" x="784" y="200" width="200" height="36" rx="12" fill="#262850"/>
+    <text transform="matrix(1 0 0 1 798 223)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#e4e1f7"><tspan x="0" y="0">Meu pedido chegou?</tspan></text>
+    <rect id="Bubble_agent_1" data-name="Bubble agent 1" x="908" y="246" width="200" height="36" rx="12" fill="#6d28d9"/>
+    <text transform="matrix(1 0 0 1 922 269)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#f5f3ff"><tspan x="0" y="0">Oi! Vou verificar agora.</tspan></text>
+    <rect id="Bubble_client_2" data-name="Bubble client 2" x="784" y="292" width="180" height="36" rx="12" fill="#262850"/>
+    <text transform="matrix(1 0 0 1 798 315)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#e4e1f7"><tspan x="0" y="0">Pode confirmar?</tspan></text>
+    <rect id="Bubble_agent_2" data-name="Bubble agent 2" x="908" y="338" width="200" height="36" rx="12" fill="#6d28d9"/>
+    <text transform="matrix(1 0 0 1 922 361)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#f5f3ff"><tspan x="0" y="0">Sim, até sexta, 18h.</tspan></text>
+    <rect id="Composer_input" data-name="Composer input" x="784" y="428" width="290" height="32" rx="16" fill="#1c1e3a" stroke="#2e2f52" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 800 448)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#6f7196"><tspan x="0" y="0">Digite uma mensagem...</tspan></text>
+    <circle id="Send_button" data-name="Send button" cx="1092" cy="444" r="13" fill="#22c55e"/>
+    <path id="Send_icon" data-name="Send icon" d="M1088 438 L1098 444 L1088 450 Z" fill="#0f1020"/>
+    <line id="Footer_divider" data-name="Footer divider" x1="566" y1="476" x2="1114" y2="476" stroke="#2a2c50" stroke-width="1"/>
+    <text transform="matrix(1 0 0 1 566 500)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" fill="#8f90b8"><tspan x="0" y="0">tickets  ·  filas  ·  campanhas  ·  tempo real</tspan></text>
+  </g>
+</svg>
