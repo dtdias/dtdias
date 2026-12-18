@@ -37,31 +37,31 @@
       <a href="https://github.com/dtdias/decompiler-progress"><img src="./assets/decompiler-progress-cover.svg" alt="Progress R-Code Inspector banner with an R-code inspection panel" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/decompiler-progress">Progress R-Code Inspector</a></h3>
       <p>Progress/OpenEdge R-code inspector: opens the <code>.r</code>, emits CP850 documentary source and rebuilds behaviour-validated functions, never executing the binary.</p>
-      <p><code>Python</code> <code>PySide6</code> <code>OpenEdge</code></p>
-      <a href="https://github.com/dtdias/decompiler-progress">View repository</a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/OpenEdge-09131B?style=flat-square" alt="OpenEdge" /></p>
+      <p><a href="https://github.com/dtdias/decompiler-progress"><img src="https://img.shields.io/badge/View_repository-09131B?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover.svg" alt="Status Board dashboard for weekly reports and delivery tracking" width="100%" /></a>
+      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover.svg" alt="Status Board slides with a weekly summary and status tags" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/status-board">Status Board</a></h3>
       <p>Turns weekly operational work into clear, editable, versioned PPTX reports.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
-      <a href="https://statusboard.trajano.dev.br/login">Open project</a>
+      <p><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=09131B" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></p>
+      <p><a href="https://statusboard.trajano.dev.br/login"><img src="https://img.shields.io/badge/Open_project-FF652F?style=flat-square" alt="Open project" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="BidInAction panel with filters and jewelry lots from Caixa auctions" width="100%" /></a>
+      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover.svg" alt="BidInAction banner with a magnifier over a gold gem" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/BidInAction">BidInAction</a></h3>
       <p>Desktop tool for filtering jewelry auctions from the Caixa auction portal.</p>
-      <p><code>Python</code> <code>PySide6</code> <code>Requests</code></p>
-      <a href="https://github.com/dtdias/BidInAction">View repository</a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/Requests-0E6BA8?style=flat-square&logo=python&logoColor=white" alt="Requests" /></p>
+      <p><a href="https://github.com/dtdias/BidInAction"><img src="https://img.shields.io/badge/View_repository-09131B?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/dtdias/neural-meter"><img src="./assets/neural-meter-cover.svg" alt="NeuralMeter HUD tracking AI usage limits" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/neural-meter">NeuralMeter</a></h3>
       <p>Local monitor for Claude and ChatGPT 5-hour and weekly usage limits; prompt text is never stored.</p>
-      <p><code>Python</code> <code>PySide6</code> <code>SQLite</code> <code>Manifest V3</code></p>
-      <a href="https://github.com/dtdias/neural-meter">View repository</a>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" /></p>
+      <p><a href="https://github.com/dtdias/neural-meter"><img src="https://img.shields.io/badge/View_repository-09131B?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -69,15 +69,15 @@
       <a href="https://github.com/dtdias/mercadovoz-pwa"><img src="./assets/mercadovoz-cover.svg" alt="MercadoVoz shopping cart controlled by voice" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/mercadovoz-pwa">MercadoVoz PWA</a></h3>
       <p>Voice-powered PWA for grocery lists and shopping.</p>
-      <p><code>PWA</code> <code>React</code> <code>TypeScript</code></p>
-      <a href="https://lista.trajano.dev.br">Open project</a>
+      <p><img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square" alt="PWA" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=09131B" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
+      <p><a href="https://lista.trajano.dev.br"><img src="https://img.shields.io/badge/Open_project-FF652F?style=flat-square" alt="Open project" /></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/dtdias/pratichat"><img src="./assets/pratichat-cover.svg" alt="PratiChat support inbox with WhatsApp tickets and conversations" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/pratichat">PratiChat</a></h3>
       <p>Team support hub for WhatsApp operations: tickets, queues, campaigns and automations in real time.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code></p>
-      <a href="https://github.com/dtdias/pratichat">View repository</a>
+      <p><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=09131B" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /></p>
+      <p><a href="https://github.com/dtdias/pratichat"><img src="https://img.shields.io/badge/View_repository-09131B?style=flat-square&logo=github&logoColor=white" alt="View repository" /></a></p>
     </td>
   </tr>
 </table>
