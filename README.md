@@ -41,7 +41,7 @@
       <p><a href="https://github.com/dtdias/decompiler-progress"><img src="https://img.shields.io/badge/Ver_reposit%C3%B3rio-09131B?style=flat-square&logo=github&logoColor=white" alt="Ver repositório" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover-pt.svg" alt="Dashboard do Status Board para relatórios e acompanhamento semanal" width="100%" /></a>
+      <a href="https://github.com/dtdias/status-board"><img src="./assets/status-board-cover-pt.svg" alt="Slides do Status Board com resumo semanal e tags de status" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/status-board">Status Board</a></h3>
       <p>Transforma o trabalho operacional semanal em relatórios PPTX claros, editáveis e versionados.</p>
       <p><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=09131B" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></p>
@@ -50,7 +50,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover-pt.svg" alt="Painel do BidInAction com filtros e lotes de joias de leilões da Caixa" width="100%" /></a>
+      <a href="https://github.com/dtdias/BidInAction"><img src="./assets/bid-in-action-cover-pt.svg" alt="Banner do BidInAction com lupa sobre uma joia dourada" width="100%" /></a>
       <h3><a href="https://github.com/dtdias/BidInAction">BidInAction</a></h3>
       <p>Ferramenta desktop para filtrar leilões de joias no portal de leilões da Caixa.</p>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/Requests-0E6BA8?style=flat-square&logo=python&logoColor=white" alt="Requests" /></p>
